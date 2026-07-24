@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="1200" height="750" fill="#f6efe3"/>
+  <circle cx="1050" cy="80" r="260" fill="#a87b2d" opacity="0.07"/>
+  <circle cx="120" cy="700" r="200" fill="#a87b2d" opacity="0.05"/>
+
+  <!-- card -->
+  <rect x="280" y="185" width="640" height="380" rx="26" fill="#fffdf8" stroke="#e8ddc8"/>
+  <rect x="280" y="185" width="640" height="6" rx="3" fill="#a87b2d"/>
+
+  <!-- sunrise mark -->
+  <g stroke="#a87b2d" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M 350 285 A 32 32 0 0 1 414 285"/>
+    <line x1="336" y1="285" x2="428" y2="285"/>
+    <line x1="382" y1="228" x2="382" y2="244"/>
+    <line x1="342" y1="244" x2="352" y2="256"/>
+    <line x1="422" y1="244" x2="412" y2="256"/>
+  </g>
+  <text x="454" y="293" font-size="26" font-weight="600" letter-spacing="7" fill="#a87b2d">MORNING MANNA</text>
+
+  <!-- verse -->
+  <text x="350" y="375" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#3d3527">"I will praise thee; for I am</text>
+  <text x="350" y="421" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#3d3527">fearfully and wonderfully made."</text>
+  <text x="350" y="465" font-size="19" letter-spacing="2" fill="#8a7a58">PSALM 139:14 · KJV</text>
+
+  <!-- chips -->
+  <g font-size="18" font-weight="600">
+    <rect x="350" y="495" width="150" height="42" rx="21" fill="none" stroke="#a87b2d"/>
+    <text x="425" y="522" fill="#a87b2d" text-anchor="middle">6:30 AM daily</text>
+    <rect x="514" y="495" width="140" height="42" rx="21" fill="#a87b2d"/>
+    <text x="584" y="522" fill="#fffdf8" text-anchor="middle">WhatsApp</text>
+    <rect x="668" y="495" width="140" height="42" rx="21" fill="none" stroke="#d8c9a6"/>
+    <text x="738" y="522" fill="#8a7a58" text-anchor="middle">403 verses</text>
+  </g>
+
+  <text x="600" y="660" font-size="20" letter-spacing="4" fill="#b2a68a" text-anchor="middle">A DEVOTION IN YOUR POCKET, EVERY MORNING</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="1200" height="750" fill="#1c1b1f"/>
+  <circle cx="90" cy="90" r="340" fill="#d0bcff" opacity="0.05"/>
+
+  <!-- headline -->
+  <text x="110" y="230" font-size="24" letter-spacing="8" fill="#cac4d0">PIXEL ROUTINES</text>
+  <text x="106" y="330" font-size="76" font-weight="700" fill="#e6e1e5">Routines,</text>
+  <text x="106" y="420" font-size="76" font-weight="700" fill="#d0bcff">the Pixel way.</text>
+  <text x="110" y="500" font-size="22" fill="#938f99">Bedtime, Morning, Focus — one tap each.</text>
+  <text x="110" y="640" font-size="20" letter-spacing="3" fill="#79747e">KOTLIN · COMPOSE · MATERIAL YOU</text>
+
+  <!-- routine cards -->
+  <g>
+    <rect x="700" y="150" width="400" height="118" rx="30" fill="#2b2930"/>
+    <circle cx="762" cy="209" r="30" fill="#d0bcff"/>
+    <path d="M 774 196 a 17 17 0 1 0 2 26 a 13 13 0 0 1 -2 -26 z" fill="#381e72"/>
+    <text x="812" y="203" font-size="26" font-weight="600" fill="#e6e1e5">Bedtime</text>
+    <text x="812" y="236" font-size="19" fill="#938f99">22:30 — DND on, Grayscale on</text>
+    <rect x="1010" y="189" width="64" height="38" rx="19" fill="#d0bcff"/>
+    <circle cx="1055" cy="208" r="15" fill="#381e72"/>
+  </g>
+  <g>
+    <rect x="700" y="292" width="400" height="118" rx="30" fill="#2b2930"/>
+    <circle cx="762" cy="351" r="30" fill="#efb8c8"/>
+    <g stroke="#4a2532" stroke-width="4.5" stroke-linecap="round">
+      <circle cx="762" cy="351" r="11" fill="none"/>
+      <line x1="762" y1="330" x2="762" y2="336"/>
+      <line x1="762" y1="366" x2="762" y2="372"/>
+      <line x1="741" y1="351" x2="747" y2="351"/>
+      <line x1="777" y1="351" x2="783" y2="351"/>
+    </g>
+    <text x="812" y="345" font-size="26" font-weight="600" fill="#e6e1e5">Morning</text>
+    <text x="812" y="378" font-size="19" fill="#938f99">06:00 — Sound on, Full brightness</text>
+    <rect x="1010" y="331" width="64" height="38" rx="19" fill="#49454f"/>
+    <circle cx="1029" cy="350" r="15" fill="#938f99"/>
+  </g>
+  <g>
+    <rect x="700" y="434" width="400" height="118" rx="30" fill="#2b2930"/>
+    <circle cx="762" cy="493" r="30" fill="#b8e0c8"/>
+    <path d="M 750 493 l 9 9 l 16 -18" stroke="#1e3a29" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="812" y="487" font-size="26" font-weight="600" fill="#e6e1e5">Focus</text>
+    <text x="812" y="520" font-size="19" fill="#938f99">Timer — apps paused, DND on</text>
+    <rect x="1010" y="473" width="64" height="38" rx="19" fill="#d0bcff"/>
+    <circle cx="1055" cy="492" r="15" fill="#381e72"/>
+  </g>
+
+  <!-- active chip -->
+  <rect x="700" y="586" width="264" height="52" rx="26" fill="none" stroke="#6dd58c"/>
+  <circle cx="732" cy="612" r="7" fill="#6dd58c"/>
+  <text x="752" y="620" font-size="21" font-weight="600" fill="#6dd58c">Routine active — Bedtime</text>
+</svg>
